@@ -1,0 +1,3 @@
+Welcome to the sonopt.io wiki!
+
+Sonopt is a system for decentralized Mobile Access Service over the 3.5Ghz CBRS band. Sonopt extends indoor LTE coverage to mobile operators that roam onto the Sonopt network.  Conversely, you earn Sonopt tokens if you contribute your own small cell coverage to the network.  You can purchase FCC approved 3.5GHz small cells from Sonopt, deploy them on the network and earn Sonopt coins. 
